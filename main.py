@@ -1,13 +1,14 @@
 """one-sentence-unpopular-truth — One Sentence, One Unpopular Truth.
 
 The line is a single brutally honest truth about work and the internet:
-the fastest way to get a reply from IT is to tell the group chat you
-fixed it yourself, and watch three experts appear in ninety seconds.
-Second party (three experts), precise number/time (ninety seconds),
-escalating consequence (the experts materialise only once the fix is
-claimed), twist word last ("seconds"), then stop. 137 characters, one
-sentence, inside the 200-character gate. No advice, no platitude, no
-second sentence, no trailing coda.
+your IT ticket waited three days for a reply, then you told the group
+chat you fixed it yourself and three senior admins appeared in ninety
+seconds. Second party (three senior admins), two precise numbers/times
+(three days, ninety seconds), escalating consequence (the admins appear
+only once the fix is claimed), twist word last ("seconds"), then stop.
+148 characters, one sentence, inside the 200-character gate. No advice,
+no platitude, no second sentence, no trailing coda. Declarative, not
+imperative: it states the truth rather than telling the reader what to do.
 """
 
 import os
@@ -19,11 +20,11 @@ def die(message: str) -> None:
     raise SystemExit(1)
 
 SETUP = (
-    "The fastest way to get a reply from IT is to tell the group chat "
-    "you fixed it yourself, and watch "
+    "Your IT ticket waited three days for a reply, then you told the "
+    "group chat you fixed it yourself and "
 )
 
-PUNCH = "three experts appear in ninety seconds."
+PUNCH = "three senior admins appeared in ninety seconds."
 
 LINE = SETUP + PUNCH
 
